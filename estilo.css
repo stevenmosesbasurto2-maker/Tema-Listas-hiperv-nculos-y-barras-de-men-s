@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 10px 40px; /* Margen lateral para alinear con el encabezado */
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.logo-text h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.logo-text p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: flex;
+    align-items: center;
+    font-size: 11px;
+}
+
+nav ul li img {
+    width: 14px;
+    height: 14px;
+    margin-right: 4px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid black;
+    margin: 0 0 20px 0;
+}
+
+/* El marco exterior que da el espacio blanco alrededor */
+.marco-exterior {
+    border: 1px solid black;
+    padding: 25px; /* Este padding crea el efecto del ejemplo */
+    margin-top: 10px;
+}
+
+
+.logo-interno {
+    width: 130px;
+    margin-bottom: 20px;
+}
+
+.titulo-azul {
+    color: blue;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+ol {
+    margin-bottom: 20px;
+}
+
+ol li {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
